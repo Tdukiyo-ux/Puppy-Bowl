@@ -4,9 +4,40 @@
     <title></title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="index.css" />
-    <script src="index.js" defer></script>
   </head>
   <body>
+    <header> 
+      <h1>🐾 PUPPY BOWL</h1>
+    </header>
+    <main>
+      <!-- left-->
+      <section id="roster-section">
+        <h2> All players </h2>
+        <div id="player-list">
+          <!-- players go here from JS-->
+        </div>
+      </section>
+      <!--right -->
+      <section id="detail-section">
+        <h2>Player detail</h2>
+        <div id="player-detail">
+          <p>click a player to see more info!</p>
+        </div>
+      </section>
+  
+      <!-- Bottom add player form -->
+      <section id="form-section">
+        <h2>Add a Puppy</h2>
+        <form id="add-player-form">
+          <input type="text" id="input-name" placeholder="Name" required/>
+          <input type="text" id="input-breed" placeholder="Breed" required/>
+          <button type="submit">add player</button>
+        </form>
+      </section>
+    </main>
     <div id="app"></div>
+
+    <!-- Load JS last so the DOM is ready -->
+    <script src="index.js"></script>
   </body>
 </html>
